@@ -1,0 +1,301 @@
+Question,Intent
+Can I talk to a human agent?,Human Handoff
+My package hasn’t arrived yet.,Order Tracking
+I want to cancel my order.,Refund Request
+The website isn’t loading.,Tech Support
+Are you open on weekends?,General Info
+How do I reset my password?,Tech Support
+Do you offer international shipping?,General Info
+What's your return policy?,General Info
+"Hello, anyone there?",Greeting
+"Hey, can you help me with my order?",Order Tracking
+Let me speak to a real person.,Human Handoff
+Where is order ORD-12345?,Order Tracking
+Can I get a refund for #123?,Refund Request
+The payment page isn’t working.,Tech Support
+Are your services available 24/7?,General Info
+Hi!,Greeting
+Can I track my shipment?,Order Tracking
+Help me cancel my purchase.,Refund Request
+Something's wrong with the app.,Tech Support
+What are your customer care hours?,General Info
+I want to speak with support.,Human Handoff
+"Track my delivery, please.",Order Tracking
+How do I return a damaged item?,Refund Request
+I keep getting logged out.,Tech Support
+Where can I find your office?,General Info
+Good evening!,Greeting
+Can you check my package status?,Order Tracking
+I'd like to initiate a return.,Refund Request
+App is crashing on startup.,Tech Support
+When does your sale end?,General Info
+Please connect me to an agent.,Human Handoff
+Is my item out for delivery?,Order Tracking
+How long do refunds take?,Refund Request
+Can't update my profile info.,Tech Support
+Do you have a FAQ page?,General Info
+Hey!,Greeting
+What’s the status of my order?,Order Tracking
+I'd like a refund.,Refund Request
+App won’t open.,Tech Support
+Can I change my delivery address?,General Info
+I need to talk to someone.,Human Handoff
+Give me a delivery update.,Order Tracking
+Return item #55432.,Refund Request
+App is slow to respond.,Tech Support
+What’s your phone number?,General Info
+Hi there!,Greeting
+What does 'order in progress' mean?,Order Tracking
+How to cancel an order?,Refund Request
+Can't access my account.,Tech Support
+Where can I learn more about your services?,General Info
+Can I talk to a human agent?,Human Handoff
+My package hasn’t arrived yet.,Order Tracking
+I want to cancel my order.,Refund Request
+The website isn’t loading.,Tech Support
+Are you open on weekends?,General Info
+How do I reset my password?,Tech Support
+Do you offer international shipping?,General Info
+What's your return policy?,General Info
+"Hello, anyone there?",Greeting
+"Hey, can you help me with my order?",Order Tracking
+Let me speak to a real person.,Human Handoff
+Where is order ORD-12345?,Order Tracking
+Can I get a refund for #123?,Refund Request
+The payment page isn’t working.,Tech Support
+Are your services available 24/7?,General Info
+Hi!,Greeting
+Can I track my shipment?,Order Tracking
+Help me cancel my purchase.,Refund Request
+Something's wrong with the app.,Tech Support
+What are your customer care hours?,General Info
+I want to speak with support.,Human Handoff
+"Track my delivery, please.",Order Tracking
+How do I return a damaged item?,Refund Request
+I keep getting logged out.,Tech Support
+Where can I find your office?,General Info
+Good evening!,Greeting
+Can you check my package status?,Order Tracking
+I'd like to initiate a return.,Refund Request
+App is crashing on startup.,Tech Support
+When does your sale end?,General Info
+Please connect me to an agent.,Human Handoff
+Is my item out for delivery?,Order Tracking
+How long do refunds take?,Refund Request
+Can't update my profile info.,Tech Support
+Do you have a FAQ page?,General Info
+Hey!,Greeting
+What’s the status of my order?,Order Tracking
+I'd like a refund.,Refund Request
+App won’t open.,Tech Support
+Can I change my delivery address?,General Info
+I need to talk to someone.,Human Handoff
+Give me a delivery update.,Order Tracking
+Return item #55432.,Refund Request
+App is slow to respond.,Tech Support
+What’s your phone number?,General Info
+Hi there!,Greeting
+What does 'order in progress' mean?,Order Tracking
+How to cancel an order?,Refund Request
+Can't access my account.,Tech Support
+Where can I learn more about your services?,General Info
+Can I talk to a human agent?,Human Handoff
+My package hasn’t arrived yet.,Order Tracking
+I want to cancel my order.,Refund Request
+The website isn’t loading.,Tech Support
+Are you open on weekends?,General Info
+How do I reset my password?,Tech Support
+Do you offer international shipping?,General Info
+What's your return policy?,General Info
+"Hello, anyone there?",Greeting
+"Hey, can you help me with my order?",Order Tracking
+Let me speak to a real person.,Human Handoff
+Where is order ORD-12345?,Order Tracking
+Can I get a refund for #123?,Refund Request
+The payment page isn’t working.,Tech Support
+Are your services available 24/7?,General Info
+Hi!,Greeting
+Can I track my shipment?,Order Tracking
+Help me cancel my purchase.,Refund Request
+Something's wrong with the app.,Tech Support
+What are your customer care hours?,General Info
+I want to speak with support.,Human Handoff
+"Track my delivery, please.",Order Tracking
+How do I return a damaged item?,Refund Request
+I keep getting logged out.,Tech Support
+Where can I find your office?,General Info
+Good evening!,Greeting
+Can you check my package status?,Order Tracking
+I'd like to initiate a return.,Refund Request
+App is crashing on startup.,Tech Support
+When does your sale end?,General Info
+Please connect me to an agent.,Human Handoff
+Is my item out for delivery?,Order Tracking
+How long do refunds take?,Refund Request
+Can't update my profile info.,Tech Support
+Do you have a FAQ page?,General Info
+Hey!,Greeting
+What’s the status of my order?,Order Tracking
+I'd like a refund.,Refund Request
+App won’t open.,Tech Support
+Can I change my delivery address?,General Info
+I need to talk to someone.,Human Handoff
+Give me a delivery update.,Order Tracking
+Return item #55432.,Refund Request
+App is slow to respond.,Tech Support
+What’s your phone number?,General Info
+Hi there!,Greeting
+What does 'order in progress' mean?,Order Tracking
+How to cancel an order?,Refund Request
+Can't access my account.,Tech Support
+Where can I learn more about your services?,General Info
+Can I talk to a human agent?,Human Handoff
+My package hasn’t arrived yet.,Order Tracking
+I want to cancel my order.,Refund Request
+The website isn’t loading.,Tech Support
+Are you open on weekends?,General Info
+How do I reset my password?,Tech Support
+Do you offer international shipping?,General Info
+What's your return policy?,General Info
+"Hello, anyone there?",Greeting
+"Hey, can you help me with my order?",Order Tracking
+Let me speak to a real person.,Human Handoff
+Where is order ORD-12345?,Order Tracking
+Can I get a refund for #123?,Refund Request
+The payment page isn’t working.,Tech Support
+Are your services available 24/7?,General Info
+Hi!,Greeting
+Can I track my shipment?,Order Tracking
+Help me cancel my purchase.,Refund Request
+Something's wrong with the app.,Tech Support
+What are your customer care hours?,General Info
+I want to speak with support.,Human Handoff
+"Track my delivery, please.",Order Tracking
+How do I return a damaged item?,Refund Request
+I keep getting logged out.,Tech Support
+Where can I find your office?,General Info
+Good evening!,Greeting
+Can you check my package status?,Order Tracking
+I'd like to initiate a return.,Refund Request
+App is crashing on startup.,Tech Support
+When does your sale end?,General Info
+Please connect me to an agent.,Human Handoff
+Is my item out for delivery?,Order Tracking
+How long do refunds take?,Refund Request
+Can't update my profile info.,Tech Support
+Do you have a FAQ page?,General Info
+Hey!,Greeting
+What’s the status of my order?,Order Tracking
+I'd like a refund.,Refund Request
+App won’t open.,Tech Support
+Can I change my delivery address?,General Info
+I need to talk to someone.,Human Handoff
+Give me a delivery update.,Order Tracking
+Return item #55432.,Refund Request
+App is slow to respond.,Tech Support
+What’s your phone number?,General Info
+Hi there!,Greeting
+What does 'order in progress' mean?,Order Tracking
+How to cancel an order?,Refund Request
+Can't access my account.,Tech Support
+Where can I learn more about your services?,General Info
+Can I talk to a human agent?,Human Handoff
+My package hasn’t arrived yet.,Order Tracking
+I want to cancel my order.,Refund Request
+The website isn’t loading.,Tech Support
+Are you open on weekends?,General Info
+How do I reset my password?,Tech Support
+Do you offer international shipping?,General Info
+What's your return policy?,General Info
+"Hello, anyone there?",Greeting
+"Hey, can you help me with my order?",Order Tracking
+Let me speak to a real person.,Human Handoff
+Where is order ORD-12345?,Order Tracking
+Can I get a refund for #123?,Refund Request
+The payment page isn’t working.,Tech Support
+Are your services available 24/7?,General Info
+Hi!,Greeting
+Can I track my shipment?,Order Tracking
+Help me cancel my purchase.,Refund Request
+Something's wrong with the app.,Tech Support
+What are your customer care hours?,General Info
+I want to speak with support.,Human Handoff
+"Track my delivery, please.",Order Tracking
+How do I return a damaged item?,Refund Request
+I keep getting logged out.,Tech Support
+Where can I find your office?,General Info
+Good evening!,Greeting
+Can you check my package status?,Order Tracking
+I'd like to initiate a return.,Refund Request
+App is crashing on startup.,Tech Support
+When does your sale end?,General Info
+Please connect me to an agent.,Human Handoff
+Is my item out for delivery?,Order Tracking
+How long do refunds take?,Refund Request
+Can't update my profile info.,Tech Support
+Do you have a FAQ page?,General Info
+Hey!,Greeting
+What’s the status of my order?,Order Tracking
+I'd like a refund.,Refund Request
+App won’t open.,Tech Support
+Can I change my delivery address?,General Info
+I need to talk to someone.,Human Handoff
+Give me a delivery update.,Order Tracking
+Return item #55432.,Refund Request
+App is slow to respond.,Tech Support
+What’s your phone number?,General Info
+Hi there!,Greeting
+What does 'order in progress' mean?,Order Tracking
+How to cancel an order?,Refund Request
+Can't access my account.,Tech Support
+Where can I learn more about your services?,General Info
+Can I talk to a human agent?,Human Handoff
+My package hasn’t arrived yet.,Order Tracking
+I want to cancel my order.,Refund Request
+The website isn’t loading.,Tech Support
+Are you open on weekends?,General Info
+How do I reset my password?,Tech Support
+Do you offer international shipping?,General Info
+What's your return policy?,General Info
+"Hello, anyone there?",Greeting
+"Hey, can you help me with my order?",Order Tracking
+Let me speak to a real person.,Human Handoff
+Where is order ORD-12345?,Order Tracking
+Can I get a refund for #123?,Refund Request
+The payment page isn’t working.,Tech Support
+Are your services available 24/7?,General Info
+Hi!,Greeting
+Can I track my shipment?,Order Tracking
+Help me cancel my purchase.,Refund Request
+Something's wrong with the app.,Tech Support
+What are your customer care hours?,General Info
+I want to speak with support.,Human Handoff
+"Track my delivery, please.",Order Tracking
+How do I return a damaged item?,Refund Request
+I keep getting logged out.,Tech Support
+Where can I find your office?,General Info
+Good evening!,Greeting
+Can you check my package status?,Order Tracking
+I'd like to initiate a return.,Refund Request
+App is crashing on startup.,Tech Support
+When does your sale end?,General Info
+Please connect me to an agent.,Human Handoff
+Is my item out for delivery?,Order Tracking
+How long do refunds take?,Refund Request
+Can't update my profile info.,Tech Support
+Do you have a FAQ page?,General Info
+Hey!,Greeting
+What’s the status of my order?,Order Tracking
+I'd like a refund.,Refund Request
+App won’t open.,Tech Support
+Can I change my delivery address?,General Info
+I need to talk to someone.,Human Handoff
+Give me a delivery update.,Order Tracking
+Return item #55432.,Refund Request
+App is slow to respond.,Tech Support
+What’s your phone number?,General Info
+Hi there!,Greeting
+What does 'order in progress' mean?,Order Tracking
+How to cancel an order?,Refund Request
+Can't access my account.,Tech Support
+Where can I learn more about your services?,General Info
