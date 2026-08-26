@@ -1,13 +1,13 @@
+import os
 import re
-import spacy
 import pandas as pd
+import spacy
 from sklearn.feature_extraction.text import CountVectorizer
-from sklearn.pipeline import Pipeline
 from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import Pipeline
 
-
-df = pd.read_csv(r"E:\customer_support_chatbot\customer_support_chatbot_updated.csv")
-df.columns = df.columns.str.strip()
+# 1. Path & Dataset Setup
+DATA_PATH = r"E:\customer_support_chatbot\customer_support_chatbot_updated.csv"
 
 additional_data = [
     {"Question": "Can I talk to a human agent?", "Intent": "Human Handoff"},
@@ -59,31 +59,48 @@ additional_data = [
     {"Question": "What does 'order in progress' mean?", "Intent": "Order Tracking"},
     {"Question": "How to cancel an order?", "Intent": "Refund Request"},
     {"Question": "Can't access my account.", "Intent": "Tech Support"},
-    {"Question": "Where can I learn more about your services?", "Intent": "General Info"}
+    {"Question": "Where can I learn more about your services?", "Intent": "General Info"},
 ]
 
+# Load existing dataset or create a new base DataFrame
+if os.path.exists(DATA_PATH):
+    df = pd.read_csv(DATA_PATH)
+    df.columns = df.columns.str.strip()
+else:
+    df = pd.DataFrame(columns=["Question", "Intent"])
+
+# Merge data and drop duplicate rows to prevent endless duplication on every run
 additional_df = pd.DataFrame(additional_data)
 df = pd.concat([df, additional_df], ignore_index=True)
-df.to_csv(r"E:\customer_support_chatbot\customer_support_chatbot_updated.csv", index=False)
+df.drop_duplicates(subset=["Question"], inplace=True)
+df.dropna(subset=["Question", "Intent"], inplace=True)
+
+# Save back cleaned data
+df.to_csv(DATA_PATH, index=False)
 
 queries = df["Question"]
 labels = df["Intent"]
 
-
+# 2. Load SpaCy Model
 try:
     nlp = spacy.load("en_core_web_sm")
 except OSError:
     print("SpaCy model not found. Run: python -m spacy download en_core_web_sm")
     exit()
 
+# Optional Lemmatizer to improve Vectorizer quality
+def preprocess_text(text):
+    doc = nlp(text.lower())
+    return " ".join([token.lemma_ for token in doc if not token.is_punct])
 
+# 3. Model Pipeline
 model = Pipeline([
-    ("vectorizer", CountVectorizer()),
+    ("vectorizer", CountVectorizer(preprocessor=preprocess_text, ngram_range=(1, 2))),
     ("classifier", LogisticRegression(max_iter=1000))
 ])
 model.fit(queries, labels)
 
-
+# 4. Response Mapping
 responses = {
     "Greeting": "Hello! How can I assist you today?",
     "Order Tracking": "You can track your order by visiting our tracking page.",
@@ -94,25 +111,32 @@ responses = {
     "Unknown": "Sorry, I didn’t understand that. Could you rephrase?"
 }
 
-
+# 5. Entity Extraction
 def extract_entities(text):
     doc = nlp(text)
     return {ent.label_: ent.text for ent in doc.ents}
 
-
 def custom_entity_recognition(text):
     entities = {}
-    order_match = re.search(r"(#\d+|ORD-\d+)", text)
+    order_match = re.search(r"(#\d+|ORD-\d+|\b\d{5}\b)", text, re.IGNORECASE)
     if order_match:
         entities["ORDER_NUMBER"] = order_match.group()
-    account_match = re.search(r"user\d+", text)
+    account_match = re.search(r"user\d+", text, re.IGNORECASE)
     if account_match:
         entities["ACCOUNT_ID"] = account_match.group()
     return entities
 
-
+# 6. Core Response Logic
 def chatbot_response(user_input):
-    intent = model.predict([user_input])[0]
+    # Predict probabilities to filter low-confidence predictions
+    probs = model.predict_proba([user_input])[0]
+    max_prob = max(probs)
+    
+    if max_prob < 0.25:  # Confidence threshold fallback
+        intent = "Unknown"
+    else:
+        intent = model.classes_[probs.argmax()]
+
     standard_entities = extract_entities(user_input)
     custom_entities = custom_entity_recognition(user_input)
     all_entities = {**standard_entities, **custom_entities}
@@ -126,10 +150,13 @@ def chatbot_response(user_input):
     else:
         return responses.get(intent, responses["Unknown"])
 
-# Run chatbot
+# 7. Execution Loop
 if __name__ == "__main__":
+    print("Chatbot initialized! Type 'exit' to quit.\n")
     while True:
-        user_input = input("You: ")
+        user_input = input("You: ").strip()
+        if not user_input:
+            continue
         if user_input.lower() in ["exit", "quit"]:
             print("Chatbot: Goodbye!")
             break
